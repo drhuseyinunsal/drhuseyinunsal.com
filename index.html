@@ -241,6 +241,61 @@
             </div>
         </div>
 
+         <!-- Öne Çıkan Uygulamalar Bölümü -->
+        <div class="apps-showcase">
+            <h2 style="text-align: center; color: var(--secondary); margin-bottom: 30px;">Öne Çıkan Uygulamalar</h2>
+            <div class="apps-grid">
+                
+                <!-- Uygulama 1 -->
+                <div class="app-card">
+                    <div class="app-icon"><i class="fa-solid fa-file-medical"></i></div>
+                    <h3>İlaç Takip & Rapor</h3>
+                    <p>Hastalara yönelik ilaç kullanım hatırlatıcı ve rapor yönetim asistanı.</p>
+                    <div class="app-links">
+                        <a href="BURAYA_PLAY_STORE_LINKI" target="_blank" class="app-btn play"><i class="fa-brands fa-google-play"></i> Play Store</a>
+                        <a href="BURAYA_APPLE_STORE_LINKI" target="_blank" class="app-btn apple"><i class="fa-brands fa-apple"></i> App Store</a>
+                    </div>
+                </div>
+
+                <!-- Uygulama 2 -->
+                <div class="app-card">
+                    <div class="app-icon"><i class="fa-solid fa-calculator"></i></div>
+                    <h3>Tıbbi Hesaplama</h3>
+                    <p>Hekimler için GFR, BMI ve diğer kritik klinik skorlama araçları.</p>
+                    <div class="app-links">
+                        <a href="BURAYA_PLAY_STORE_LINKI" target="_blank" class="app-btn play"><i class="fa-brands fa-google-play"></i> Play Store</a>
+                    </div>
+                </div>
+
+                <!-- Uygulama 3 -->
+                <div class="app-card">
+                    <div class="app-icon"><i class="fa-solid fa-book-medical"></i></div>
+                    <h3>Dahiliye Rehberi</h3>
+                    <p>Güncel klinik protokoller ve tanı-tedavi algoritmaları üzerine uzman rehber.</p>
+                    <div class="app-links">
+                        <a href="BURAYA_PLAY_STORE_LINKI" target="_blank" class="app-btn play"><i class="fa-brands fa-google-play"></i> Play Store</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <style>
+            /* Yeni Uygulama Kartları Stilleri */
+            .apps-showcase { margin-bottom: 50px; }
+            .apps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+            .app-card { background: white; padding: 30px; border-radius: 20px; text-align: center; border: 1px solid #e2e8f0; transition: all 0.3s ease; }
+            .app-card:hover { border-color: var(--primary); box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1); }
+            .app-icon { font-size: 3rem; color: var(--accent); margin-bottom: 15px; }
+            .app-card h3 { color: var(--secondary); margin-bottom: 10px; font-size: 1.25rem; }
+            .app-card p { font-size: 0.95rem; color: var(--text-light); margin-bottom: 20px; min-height: 45px; }
+            .app-links { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+            .app-btn { padding: 8px 16px; border-radius: 8px; text-decoration: none; font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 8px; transition: opacity 0.2s; }
+            .app-btn.play { background-color: #000; color: #fff; }
+            .app-btn.apple { background-color: #555; color: #fff; }
+            .app-btn:hover { opacity: 0.8; }
+        </style>
+
         <!-- İletişim Alanı -->
         <div class="contact-section">
             <a href="mailto:drhuseyinunsal@gmail.com" class="contact-btn">
